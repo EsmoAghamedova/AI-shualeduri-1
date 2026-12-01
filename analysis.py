@@ -7,12 +7,7 @@ def total_inventory_value(products: list) -> float:
 
 
 def low_stock_list(products, limit=10):
-    low_stock = []
-    for product in products:
-        if product["quantity"] < limit:
-            low_stock.append(product)
-    return low_stock
-
+    return [product for product in products if product["quantity"] < limit]
 
 def group_by_category(products):
     pass
