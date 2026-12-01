@@ -25,6 +25,11 @@ def load_products(path):
                 "quantity": int(row["quantity"]),
                 "category": row["category"]
             }
+            try:
+                check_stock(product)
+            except OutOfStockError:
+                out_of_stock.append(product["name"])
+                continue
             products.append(product)
 
     return products, out_of_stock
