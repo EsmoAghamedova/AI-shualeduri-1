@@ -1,4 +1,5 @@
-import csv
+import csv 
+import json
 
 class OutOfStockError(Exception):
     """გამონაკლისი: პროდუქტის მარაგი ნულის ტოლია."""
@@ -43,3 +44,8 @@ def load_products(path):
         return [], []
 
     return products, out_of_stock
+
+def save_report(report, path):
+    """წერს report ლექსიკონს JSON ფაილში (utf-8, ქართული სიმბოლოებით)."""
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=4)
