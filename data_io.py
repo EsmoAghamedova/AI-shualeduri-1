@@ -16,20 +16,30 @@ def load_products(path):
     products = []
     out_of_stock = []
 
-    with open(path, encoding="utf-8", newline="") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            product = {
-                "name": row["name"],
-                "price": float(row["price"]),
-                "quantity": int(row["quantity"]),
-                "category": row["category"]
-            }
-            try:
-                check_stock(product)
-            except OutOfStockError:
-                out_of_stock.append(product["name"])
-                continue
-            products.append(product)
+    try:
+        with open(path, encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                try:
+                    product = {
+                        "name": row["name"],
+                        "price": float(row["price"]),
+                        "quantity": int(row["quantity"]),
+                        "category": row["category"]
+                    }
+                except ValueError:
+                    print(f"გაფრთხილება: არასწორი მონაცემი, სტრიქონი გამოტოვებულია: {row}")
+                    continue
+
+                try:
+                    check_stock(product)
+                except OutOfStockError:
+                    out_of_stock.append(product["name"])
+                    continue
+
+                products.append(product)
+    except FileNotFoundError:
+        print(f"შეცდომა: ფაილი ვერ მოიძებნა: {path}")
+        return [], []
 
     return products, out_of_stock
