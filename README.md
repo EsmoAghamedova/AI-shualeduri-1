@@ -110,10 +110,6 @@ name,price,quantity,category
 | 4 | `inventory.csv` არ არსებობს | გასაგები შეტყობინება, პროგრამა არ ინგრევა |
 | 5 | ქართული სიმბოლოები | სწორად იწერება და იკითხება (UTF-8) |
 
-## შეჯამება
-
--
-
 ---
 
 # 🛒 Store Inventory System
@@ -228,5 +224,3 @@ Variables and operators · strings and f-strings · lists and tuples · dictiona
 | 4 | `inventory.csv` missing | Clear message, no crash |
 | 5 | Georgian characters | Saved and read correctly (UTF-8) |
 
-## Summary
--
