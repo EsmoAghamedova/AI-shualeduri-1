@@ -92,8 +92,8 @@ name,price,quantity,category
 
 | წევრი | პასუხისმგებლობა | ფაილები |
 |---|---|---|
-| **პირი A** | CSV ფაილი, საკუთარი გამონაკლისი, ჩატვირთვა, შეცდომების დამუშავება, JSON-ში შენახვა | `data_io.py`, `inventory.csv` |
-| **პირი B** | გამოთვლები, დაბალი მარაგის სია, დაჯგუფება, დალაგება, ფორმატირებული გამოტანა, მენიუ | `analysis.py` |
+| **ნიკა** | CSV ფაილი, საკუთარი გამონაკლისი, ჩატვირთვა, შეცდომების დამუშავება, JSON-ში შენახვა | `data_io.py`, `inventory.csv` |
+| **ესმირა** | გამოთვლები, დაბალი მარაგის სია, დაჯგუფება, დალაგება, ფორმატირებული გამოტანა, მენიუ | `analysis.py` |
 | **ორივე** | `main.py`-ის ინტეგრაცია, ტესტები, code review, საბოლოო შეჯამება | `main.py`, `test.md` |
 
 ## გამოყენებული კონცეფციები
@@ -210,9 +210,9 @@ name,price,quantity,category
 
 | Member | Responsibility | Files |
 |---|---|---|
-| **Person A** | CSV file, custom exception, loading, error handling, saving JSON | `data_io.py`, `inventory.csv` |
-| **Person B** | Calculations, low-stock list, grouping, sorting, formatted output, menu | `analysis.py` |
-| **Both** | `main.py` integration, tests, code review, final summary | `main.py`, `test.md` |
+| **NIKA** | CSV file, custom exception, loading, error handling, saving JSON | `data_io.py`, `inventory.csv` |
+| **ESMO** | Calculations, low-stock list, grouping, sorting, formatted output, menu | `analysis.py` |
+| **BOTH** | `main.py` integration, tests, code review, final summary | `main.py`, `test.md` |
 
 ## Concepts Used
 
