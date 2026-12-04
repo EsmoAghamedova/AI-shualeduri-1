@@ -1,0 +1,112 @@
+{
+    "total_value": 724.0,
+    "low_stock": [
+        {
+            "name": "ყველი",
+            "price": 12.0,
+            "quantity": 8,
+            "category": "რძის პროდუქტები"
+        },
+        {
+            "name": "შოკოლადი",
+            "price": 3.0,
+            "quantity": 5,
+            "category": "ტკბილეული"
+        },
+        {
+            "name": "ყავა",
+            "price": 8.9,
+            "quantity": 7,
+            "category": "სასმელი"
+        }
+    ],
+    "out_of_stock": [
+        "ზეთი"
+    ],
+    "by_category": {
+        "რძის პროდუქტები": [
+            {
+                "name": "რძე",
+                "price": 2.5,
+                "quantity": 25,
+                "category": "რძის პროდუქტები"
+            },
+            {
+                "name": "ყველი",
+                "price": 12.0,
+                "quantity": 8,
+                "category": "რძის პროდუქტები"
+            }
+        ],
+        "საცხობი": [
+            {
+                "name": "პური",
+                "price": 1.2,
+                "quantity": 40,
+                "category": "საცხობი"
+            }
+        ],
+        "ტკბილეული": [
+            {
+                "name": "შოკოლადი",
+                "price": 3.0,
+                "quantity": 5,
+                "category": "ტკბილეული"
+            }
+        ],
+        "სასმელი": [
+            {
+                "name": "წყალი",
+                "price": 1.0,
+                "quantity": 60,
+                "category": "სასმელი"
+            },
+            {
+                "name": "ყავა",
+                "price": 8.9,
+                "quantity": 7,
+                "category": "სასმელი"
+            }
+        ],
+        "ხილი": [
+            {
+                "name": "ვაშლი",
+                "price": 3.5,
+                "quantity": 20,
+                "category": "ხილი"
+            }
+        ],
+        "ბოსტნეული": [
+            {
+                "name": "კარტოფილი",
+                "price": 2.0,
+                "quantity": 30,
+                "category": "ბოსტნეული"
+            }
+        ],
+        "ხორცი": [
+            {
+                "name": "ქათმის ხორცი",
+                "price": 14.5,
+                "quantity": 12,
+                "category": "ხორცი"
+            }
+        ],
+        "საკვები": [
+            {
+                "name": "მაკარონი",
+                "price": 2.4,
+                "quantity": 18,
+                "category": "საკვები"
+            }
+        ],
+        "საყოფაცხოვრებო": [
+            {
+                "name": "საპონი",
+                "price": 2.2,
+                "quantity": 15,
+                "category": "საყოფაცხოვრებო"
+            }
+        ]
+    }
+}

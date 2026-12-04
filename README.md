@@ -27,7 +27,7 @@ inventory_project/
 ├── data_io.py             # ფაილებთან მუშაობა და გამონაკლისები
 ├── analysis.py            # გამოთვლები და დაჯგუფება
 ├── main.py                # საწყისი ფაილი
-├── tests.md               # ტესტ-სცენარები
+├── test.md                # ტესტ-სცენარები
 └── README.md
 ```
 
@@ -55,6 +55,12 @@ name,price,quantity,category
 ზეთი,7.80,0,საკვები
 შოკოლადი,3.00,5,ტკბილეული
 წყალი,1.00,60,სასმელი
+ვაშლი,3.50,20,ხილი
+კარტოფილი,2.00,30,ბოსტნეული
+ქათმის ხორცი,14.50,12,ხორცი
+ყავა,8.90,7,სასმელი
+მაკარონი,2.40,18,საკვები
+საპონი,2.20,15,საყოფაცხოვრებო
 ```
 
 ## გამოტანის ფორმატი
@@ -88,7 +94,7 @@ name,price,quantity,category
 |---|---|---|
 | **პირი A** | CSV ფაილი, საკუთარი გამონაკლისი, ჩატვირთვა, შეცდომების დამუშავება, JSON-ში შენახვა | `data_io.py`, `inventory.csv` |
 | **პირი B** | გამოთვლები, დაბალი მარაგის სია, დაჯგუფება, დალაგება, ფორმატირებული გამოტანა, მენიუ | `analysis.py` |
-| **ორივე** | `main.py`-ის ინტეგრაცია, ტესტები, code review, საბოლოო შეჯამება | `main.py`, `tests.md` |
+| **ორივე** | `main.py`-ის ინტეგრაცია, ტესტები, code review, საბოლოო შეჯამება | `main.py`, `test.md` |
 
 ## გამოყენებული კონცეფციები
 
@@ -98,7 +104,7 @@ name,price,quantity,category
 
 | # | სცენარი | მოსალოდნელი შედეგი |
 |---|---|---|
-| 1 | ნორმალური CSV 6 პროდუქტით | ჯამი სწორია, `report.json` შეიქმნა |
+| 1 | ნორმალური CSV 12 პროდუქტით | ჯამი სწორია, `report.json` შეიქმნა |
 | 2 | პროდუქტი `quantity = 0` | `OutOfStockError` დაიჭირება, დანარჩენი მუშავდება |
 | 3 | `price = "abc"` | `ValueError` დამუშავდა, პროგრამა აგრძელებს მუშაობას |
 | 4 | `inventory.csv` არ არსებობს | გასაგები შეტყობინება, პროგრამა არ ინგრევა |
@@ -139,7 +145,7 @@ inventory_project/
 ├── data_io.py             # file handling and exceptions
 ├── analysis.py            # calculations and grouping
 ├── main.py                # entry point
-├── tests.md               # test scenarios
+├── test.md                # test scenarios
 └── README.md
 ```
 
@@ -167,6 +173,12 @@ name,price,quantity,category
 ზეთი,7.80,0,საკვები
 შოკოლადი,3.00,5,ტკბილეული
 წყალი,1.00,60,სასმელი
+ვაშლი,3.50,20,ხილი
+კარტოფილი,2.00,30,ბოსტნეული
+ქათმის ხორცი,14.50,12,ხორცი
+ყავა,8.90,7,სასმელი
+მაკარონი,2.40,18,საკვები
+საპონი,2.20,15,საყოფაცხოვრებო
 ```
 
 ## Output Format
@@ -200,7 +212,7 @@ name,price,quantity,category
 |---|---|---|
 | **Person A** | CSV file, custom exception, loading, error handling, saving JSON | `data_io.py`, `inventory.csv` |
 | **Person B** | Calculations, low-stock list, grouping, sorting, formatted output, menu | `analysis.py` |
-| **Both** | `main.py` integration, tests, code review, final summary | `main.py`, `tests.md` |
+| **Both** | `main.py` integration, tests, code review, final summary | `main.py`, `test.md` |
 
 ## Concepts Used
 
@@ -210,7 +222,7 @@ Variables and operators · strings and f-strings · lists and tuples · dictiona
 
 | # | Scenario | Expected result |
 |---|---|---|
-| 1 | Normal CSV with 6 products | Correct total, `report.json` created |
+| 1 | Normal CSV with 12 products | Correct total, `report.json` created |
 | 2 | Product with `quantity = 0` | `OutOfStockError` caught, others still processed |
 | 3 | `price = "abc"` | `ValueError` handled, program keeps running |
 | 4 | `inventory.csv` missing | Clear message, no crash |
